@@ -1,7 +1,7 @@
-Debian Buster was released on [14 August 2021](https://www.debian.org/releases/bullseye/), and it's
+Debian Bullseye was released on [14 August 2021](https://www.debian.org/releases/bullseye/), and it's
 been supported by the Debian team for over five years. Yesterday, 31 August 2026 it reached its
 [long term support end of life](https://www.debian.org/releases/). Therefore we have stopped
-building new package releases on Buster, for the `cp39` ABI.
+building new package releases on Bullseye, for the `cp39` ABI.
 
 <figure class="block-image">
 <img src="images/bullseye.webp" />
@@ -9,7 +9,7 @@ building new package releases on Buster, for the `cp39` ABI.
 </figure>
 
 Now that the sun has set on Bullseye, we'll return to building for just two ABIs, until next summer
-when Debian Forkie will be released, and we'll go back up to three.
+when Debian Forky will be released, and we'll go back up to three.
 
 This also draws a conclusion to the [ABI ordering
 bug](https://github.com/piwheels/piwheels/issues/288) we have suffered with on piwheels. Since ABIs
