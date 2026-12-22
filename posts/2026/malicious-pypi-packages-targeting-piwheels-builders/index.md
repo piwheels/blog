@@ -79,4 +79,6 @@ including blocking network access during builds, isolating each build, and delay
 brand-new projects so PyPI's malware checks have a chance to act first.
 
 piwheels is maintained by one person in their spare time, so last month I applied to Anthropic's
-Claude for Open Source program for help with this work. I haven't heard back yet.
+Claude for Open Source program for help with this work. ~I haven't heard back yet.~
+
+**Update: I have now been granted access to the Claude for Open Source Program. Thanks, Anthropic!**
