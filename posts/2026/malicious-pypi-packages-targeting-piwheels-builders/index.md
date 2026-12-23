@@ -14,6 +14,8 @@ Packages `qorin-ui`, `qorin-widgets`, `quartz-tools` and `orbit-sync` ran on fou
 Six related packages (`cobalt-sync`, `driftlink`, `hexrelay`, `nexo-utils`, `nimbus-link` and
 `pexalink`) came from the same campaign.
 
+We don't store any credentials on the builder Pis.
+
 ## Releases on 21 December: remote access
 
 Packages `ci-warden`, `buildforge-cli`, `deploykite` and `stagecraft-ci` all claimed to be
@@ -64,6 +66,9 @@ the project page:
 <figcaption>Quarantined project on piwheels.org</figcaption>
 </figure>
 
+I have also introduced a delay for builds of brand new projects so PyPI's malware checks have a
+chance to act first.
+
 ## Email address
 
 It was noted in the two emails I received that the email address listed on the FAQ page did not work
@@ -75,8 +80,7 @@ domain name. I have corrected this on the FAQ page and used my personal email ad
 Following PyPI's quarantine status closes the gap that let us keep building and serving these
 packages, but the underlying problem remains: building a package from source can mean running
 arbitrary code, most commonly via `setup.py`. I'm looking at ways to limit what that code can do,
-including blocking network access during builds, isolating each build, and delaying builds of
-brand-new projects so PyPI's malware checks have a chance to act first.
+including blocking network access during builds and isolating each build.
 
 piwheels is maintained by one person in their spare time, so last month I applied to Anthropic's
 Claude for Open Source program for help with this work. <s>I haven't heard back yet.</s>
